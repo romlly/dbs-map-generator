@@ -1,0 +1,9 @@
+# Dépendances pour generate_checklist.py
+requests>=2.31
+beautifulsoup4>=4.12
+Pillow>=10.0
+reportlab>=4.0
+
+# Fallback navigateur headless (recommandé : la page Bandai utilise du JS).
+# Après installation : `playwright install chromium`
+playwright>=1.40
